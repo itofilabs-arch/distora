@@ -68,13 +68,13 @@
   </div>
 
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: <strong>6 December 2026</strong></p>
+  <p class="updated">Last updated: <strong>19 December 2026</strong></p>
 
   <p>
     Distora is made by <b>Itofi Labs</b>. Distora is a private app for couples: you pair with one partner, and the
     two of you share a small space on your phones, with home‑screen widgets (distance, doodles, a photo frame,
     affection, to‑dos, countdowns, anniversaries and status), a private chat, daily check‑ins and questions,
-    a shared diary of your time together, and games for two. This page explains what information the app
+    a shared diary of your time together, a shared 3D room, and games for two. This page explains what information the app
     collects, why, who can see it, and how you can delete it.
   </p>
   <p>
@@ -130,8 +130,9 @@
       <td>Content you create</td>
       <td>Doodles you draw; <b>photos</b> you send to the shared photo frame (from your camera or photo library,
         only when you choose them); <b>chat messages</b>; to‑do items; countdown and anniversary titles and dates;
-        the "affection" taps (hug, kiss, etc.) and thumb touches you send; diary entries (text, doodles, moods); and the dates and
-        time you spend together. This content is visible to your paired partner.</td>
+        the "affection" taps (hug, kiss, etc.) and thumb touches you send; diary entries (text, doodles, moods); how you
+        say you're feeling; what you put in Our Room (photos, notes, paintings, answers, saved memories and your pet); and the
+        dates and time you spend together. This content is visible to your paired partner.</td>
     </tr>
     <tr>
       <td>Check‑ins, questions and games</td>
@@ -141,7 +142,7 @@
     </tr>
     <tr>
       <td>Location</td>
-      <td>Your phone's location, using its low‑power setting (usually accurate to around a city block), used only to calculate the distance between you and your partner and to work out when the two of you are together (to time your dates and show when you were last together). See
+      <td>Your phone's location, using its low‑power setting (usually accurate to around a city block), used to calculate the distance between you and your partner, to work out when the two of you are together (to time your dates and show when you were last together), and to note the day's distance and nearest cities in your shared diary. See
         <a href="#location">Section 2</a> for detail — this is only collected if you turn it on.</td>
     </tr>
     <tr>
@@ -157,8 +158,9 @@
     </tr>
     <tr>
       <td>Usage statistics</td>
-      <td>Anonymous app‑usage events collected with Firebase Analytics, for example "an affection was sent" or
-        "a game was started", with short categories and counts only. They never contain names, emails, messages,
+      <td>Pseudonymous app‑usage events collected with Firebase Analytics. They are linked to a random account ID, not to
+        your name or email, for example "an affection was sent" or
+        "a game was started", and hold short categories and counts only. They never contain names, emails, messages,
         photos, locations or any free text. They also include basic technical data Firebase gathers, such as
         device model, operating system version, app version, language and approximate region. We turned off the
         Android advertising ID, so it is not collected. You can switch usage statistics off in
@@ -173,7 +175,7 @@
 
   <h2 id="location">2. Location, specifically</h2>
   <p>
-    Location is used <b>only</b> to show the distance between you and your partner and to detect when the two of you are in the same place (so Distora can time your dates and show the last day you were together), and only if you grant permission. If you don't use those
+    Location is used <b>only</b> to show the distance between you and your partner, to detect when the two of you are in the same place (so Distora can time your dates and show the last day you were together), and to keep the day's distance in your shared diary, and only if you grant permission. If you don't use those
     features, no location is ever collected.
   </p>
   <ul>
@@ -183,7 +185,9 @@
       background or closed. You can decline this and use "While using the app" instead, or turn location off
       entirely, at any time in your phone's Settings.</li>
     <li>Your location is shared with exactly <b>one</b> person: the partner you're paired with. It appears to your partner as the distance between you and as a position on the in‑app globe. We do not use it
-      for advertising, analytics, or anything else, and we do not sell it.</li>
+      for advertising or analytics, and we do not sell it.</li>
+    <li>If your shared diary keeps distances, it also saves the day's distance and the city nearest each of you. These
+      entries stay in the diary until one of you removes them. You can switch this off in the diary.</li>
     <li>Turning location off stops new updates; it doesn't retroactively delete a distance value already shown to
       your partner, but no further location is collected or shared.</li>
   </ul>
@@ -191,13 +195,13 @@
   <h2 id="use">3. How we use it</h2>
   <ul>
     <li>To create your account, pair you with your partner, and keep the app's shared content (doodles, photos,
-      chat, to‑dos, countdowns, diary, check‑ins, games, affection, status) in sync between your two devices and
+      chat, to‑dos, countdowns, diary, check‑ins, games, Our Room, feelings, affection, status) in sync between your two devices and
       your widgets.</li>
     <li>To calculate and show the distance between you and your partner, and to time your dates and show when you were last together, if you've enabled location.</li>
     <li>To send push notifications about things your partner does (a doodle, a photo, a message, a touch, an
       affection tap, your turn in a game).</li>
     <li>To process and verify a Distora Pro subscription, if you buy one.</li>
-    <li>To understand which features are used and improve the app, using the anonymous usage statistics described
+    <li>To understand which features are used and improve the app, using the pseudonymous usage statistics described
       above.</li>
     <li>To keep the service secure and diagnose problems.</li>
   </ul>
@@ -219,7 +223,7 @@
     <tr><th>Service</th><th>What it's used for</th></tr>
     <tr><td>Google Firebase</td><td>Authentication, the database that stores your account and shared content
       (including photos you send to the frame and chat messages), delivering push notifications, and Firebase
-      Analytics for the anonymous usage statistics described above, and Firebase Remote Config for app settings and tests (for example, which version of a screen is shown).</td></tr>
+      Analytics for the pseudonymous usage statistics described above, and Firebase Remote Config for app settings and tests (for example, which version of a screen is shown).</td></tr>
     <tr><td>Google Sign‑In</td><td>The sign‑in method ("Continue with Google").</td></tr>
     <tr><td>RevenueCat</td><td>Processes and verifies Distora Pro subscriptions.</td></tr>
     <tr><td>Cloudflare</td><td>Runs a small server ("relay") we operate that triggers push notifications and
@@ -236,11 +240,11 @@
   <p>
     We keep your account and content for as long as your account exists, so the app keeps working for you and
     your partner. A photo you send to the shared frame replaces the previous one. If you delete your account
-    (<a href="#delete">Section 7</a>), your sign‑in account and personal profile data are deleted. Shared content
-    already visible to your partner (such as doodles, photos or messages you sent, diary entries, or to‑do items on
+    (<a href="#delete">Section 7</a>), your sign‑in account and the personal data listed there are deleted. Shared content
+    already visible to your partner (such as your display name, doodles, messages or Our Room photos you sent, diary entries, or to‑do items on
     a shared list) may remain on your partner's side, since it's part of their history too — deleting your account
     doesn't reach into their copy. Usage statistics are kept by Firebase Analytics for the period set in our
-    Firebase project, and are not linked to your name or content.
+    Firebase project, and are not linked to your name, email or content.
   </p>
 
   <h2 id="delete">7. Deleting your data</h2>
@@ -249,13 +253,17 @@
   </p>
   <ul>
     <li>Deletes your Distora account (the one linked to your Google sign‑in), so you can no longer sign in as you.</li>
-    <li>Deletes your personal profile data.</li>
-    <li>Removes the app's data stored on your phone, including your widgets.</li>
+    <li>Deletes your email, profile photo, location, device status, feeling, shared‑frame photo and notification address.</li>
+    <li>Clears your widgets and signs you out on this phone. Uninstall the app to remove anything left on it.</li>
+
   </ul>
   <p>
     It does <b>not</b> automatically delete the shared space you and your partner built together (for example a
-    doodle, photo or message you sent them, or a shared to‑do list) — that remains on their side of the pairing, the
+    doodle or message you sent them, Our Room, your diary, or a shared to‑do list), or your display name in it — that remains on their side of the pairing, the
     same way a message you sent someone isn't erased from their inbox when you delete your own account elsewhere.
+  </p>
+  <p>
+    Older versions of the app may leave some of this behind. If you deleted your account with one, email us and we'll remove it.
   </p>
   <p>
     You can also request deletion, or ask any question about your data, without using the app — see
@@ -265,9 +273,8 @@
 
   <h2 id="children">8. Children</h2>
   <p>
-    Distora is intended for couples and is not directed at children. We do not knowingly collect data from anyone
-    under 13 (or the minimum age required in your country). If you believe a child has provided us data, contact
-    us and we'll delete it.
+    Distora is for adults aged 18 or over. We do not knowingly collect data from anyone under 18. If you believe a
+    minor has given us data, contact us and we'll delete it.
   </p>
 
   <h2 id="security">9. Security</h2>
